@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cadastro - TechMarket</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;padding:12px;background:#fafafa}
+    form{max-width:480px;background:#fff;padding:16px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+    label{display:block;margin-bottom:8px}
+    input{width:100%;padding:8px;margin-top:4px;border:1px solid #ddd;border-radius:6px}
+    .error{color:#c92a2a;margin-top:8px}
+  </style>
+</head>
+<body>
+  <form id="cadForm" novalidate>
+    <label>CPF:
+      <input id="cpf" name="cpf" maxlength="14" placeholder="000.000.000-00" />
+    </label>
+    <label>Data de Nascimento:
+      <input id="birth" name="birth" type="date" />
+    </label>
+    <label>Telefone:
+      <input id="phone" name="phone" placeholder="(11) 90000-0000" />
+    </label>
+    <button type="submit">Enviar</button>
+  </form>
+  <div id="errors" class="error" aria-live="polite"></div>
+  <script src="cadastro.js"></script>
+</body>
+</html>

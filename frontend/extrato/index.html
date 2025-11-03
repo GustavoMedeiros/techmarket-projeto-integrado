@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Extrato - TechMarket</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Extrato</h1>
+      <p class="balance">Saldo: <span id="balance">R$ 0,00</span></p>
+    </header>
+
+    <section class="filter">
+      <label>De: <input type="date" id="from" /></label>
+      <label>Até: <input type="date" id="to" /></label>
+      <button id="btnFilter">Filtrar</button>
+      <button id="btnReset">Redefinir</button>
+    </section>
+
+    <ul id="transactions" class="transactions" aria-live="polite"></ul>
+    <p id="count" class="count"></p>
+  </main>
+
+  <script src="extrato.js"></script>
+</body>
+</html>
